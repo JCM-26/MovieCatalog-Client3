@@ -1,0 +1,38 @@
+:root {
+  --marquee-gold: #f5c518;
+  --marquee-ink: #16181d;
+}
+
+body {
+  background-color: #f6f5f2;
+}
+
+.navbar-marquee {
+  background-color: var(--marquee-ink);
+}
+
+.btn-marquee {
+  background-color: var(--marquee-gold);
+  border-color: var(--marquee-gold);
+  color: var(--marquee-ink);
+  font-weight: 600;
+}
+
+.btn-marquee:hover {
+  background-color: #e0b30f;
+  border-color: #e0b30f;
+  color: var(--marquee-ink);
+}
+
+.movie-card {
+  transition: transform 0.15s ease, box-shadow 0.15s ease;
+}
+
+.movie-card:hover {
+  transform: translateY(-2px);
+  box-shadow: 0 0.5rem 1rem rgba(0, 0, 0, 0.1);
+}
+
+.badge-genre {
+  background-color: var(--marquee-ink);
+}
